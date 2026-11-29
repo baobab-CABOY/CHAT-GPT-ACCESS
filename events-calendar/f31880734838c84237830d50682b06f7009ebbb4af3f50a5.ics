@@ -784,4 +784,63 @@ DESCRIPTION:Source: Davidé / Bunnyguts\nPrice: $20 first release\; $25 fin
  : https://www.eventbrite.ca/e/berlin-techno-boxing-day-2026-tickets-200534
  4743109
 END:VEVENT
+BEGIN:VEVENT
+UID:cafecleopatre-marvel-versus-dc-cabaret-variety-show-2026-12-04@mtl-even
+ ts
+DTSTAMP:20261129T205304Z
+DTSTART;TZID=America/Toronto:20261204T203000
+DTEND;TZID=America/Toronto:20261204T230000
+SUMMARY:Café Cléopâtre: Marvel Versus DC - Cabaret Variety Show
+LOCATION:Café Cléopâtre, 1230 Boulevard Saint-Laurent, Montréal, QC H2X
+  2S5, Canada
+URL:https://www.eventbrite.ca/e/marvel-versus-dc-cabaret-variety-show-ticke
+ ts-1995195857519
+DESCRIPTION:Source: Café Cléopâtre; Price: C$38.61; doors 19:30, show 20
+ :30-23:00; age 18+; circus, pole and burlesque cabaret; no dress code list
+ ed. Event URL: https://www.eventbrite.ca/e/marvel-versus-dc-cabaret-variet
+ y-show-tickets-1995195857519
+END:VEVENT
+BEGIN:VEVENT
+UID:opalace-la-fabrique-du-pere-noel-2026-12-05@mtl-events
+DTSTAMP:20261129T205304Z
+DTSTART;TZID=America/Toronto:20261205T140000
+DTEND;TZID=America/Toronto:20261205T180000
+SUMMARY:Opalace: La Fabrique du Père Noël
+LOCATION:Montréal, QC, Canada (address sent after registration)
+URL:https://ageplaymtl.com/fr/evenements/la-fabrique-du-pere-noel
+DESCRIPTION:Source: Opalace / Montreal Littles and Ageplayers; Price: C$30 
+ cash at the door; dress code: Christmas pajamas, festive sweaters or elf h
+ ats; audience: Littles and Ageplayers community; address sent after regist
+ ration; activities include crafts, group games, stories and play spaces. E
+ vent URL: https://ageplaymtl.com/fr/evenements/la-fabrique-du-pere-noel
+END:VEVENT
+BEGIN:VEVENT
+UID:cafecleopatre-candyass-cabaret-beyond-100-2026-12-18@mtl-events
+DTSTAMP:20261129T205304Z
+DTSTART;TZID=America/Toronto:20261218T210000
+DTEND;TZID=America/Toronto:20261218T230000
+SUMMARY:Café Cléopâtre: Candyass Cabaret Beyond 100
+LOCATION:Café Cléopâtre, 1230 Boulevard Saint-Laurent, Montréal, QC, Ca
+ nada
+URL:https://stayhappening.com/e/candyass-cabaret-beyond-100-E118SB7KTDXN6
+DESCRIPTION:Source: Café Cléopâtre; Price: C$22-C$120.98; cabaret and va
+ riety show; performers include Classy Clare, Penny Royale, Diane Labelle, 
+ Leo Luxe, Velma Candyass and Miss Pretty Pretensious; doors 20:00, show 21
+ :00-23:00; no dress code listed. Event URL: https://stayhappening.com/e/ca
+ ndyass-cabaret-beyond-100-E118SB7KTDXN6
+END:VEVENT
+BEGIN:VEVENT
+UID:tension-soiree-shibari-2026-12-26@mtl-events
+DTSTAMP:20261129T205304Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Tension: Soirée Shibari
+LOCATION:Tension, 1121 Sainte-Catherine Est, Montréal, QC, Canada
+URL:https://18.boucle.events/en/events/montreal/soiree-shibari
+DESCRIPTION:Source: Tension; time not confirmed for Dec 26 (the listing say
+ s this event is also on Dec 26; 20:00-22:30 and C$35 are shown for the Nov
+  28 listing only); 18+; no wheelchair access; shibari performances followe
+ d by open rope practice. Event URL: https://18.boucle.events/en/events/mon
+ treal/soiree-shibari
+END:VEVENT
 END:VCALENDAR
