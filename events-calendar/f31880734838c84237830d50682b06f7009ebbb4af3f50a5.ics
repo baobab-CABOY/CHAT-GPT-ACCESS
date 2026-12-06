@@ -864,4 +864,52 @@ DESCRIPTION:Source: L’Orage Club. Time not listed. Price: not listed. Mem
  llery and frosted accessories. Event URL: https://www.orage.club/en/post/s
  aturday-dec-19th-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-10@mtl-events
+DTSTAMP:20261206T201418Z
+DTSTART;TZID=America/Toronto:20261210T190000
+SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
+LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
+ , Canada
+URL:https://poudingchomeur.com/en/event/tits-the-season-3-the-unholy-trinit
+ y-2026-12-10
+DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
+ organizer posted C$25 flash price before Nov 28\; current listed price aft
+ er sale C$35). Time listed as 19:00\; end time not listed. Burlesque holid
+ ay pageant fundraiser. Event URL: https://poudingchomeur.com/en/event/tits
+ -the-season-3-the-unholy-trinity-2026-12-10
+END:VEVENT
+BEGIN:VEVENT
+UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-11@mtl-events
+DTSTAMP:20261206T201418Z
+DTSTART;TZID=America/Toronto:20261211T200000
+DTEND;TZID=America/Toronto:20261211T230000
+SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
+LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
+ , Canada
+URL:https://cultmtl.com/event/tits-the-season-3-the-unholy-trinity/
+DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
+ organizer posted C$25 flash price before Nov 28\; current listed price aft
+ er sale C$35). Time listed as 20:00–23:00. Burlesque holiday pageant fun
+ draiser. Event URL: https://cultmtl.com/event/tits-the-season-3-the-unholy
+ -trinity/
+END:VEVENT
+BEGIN:VEVENT
+UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-12@mtl-events
+DTSTAMP:20261206T201418Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
+LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
+ , Canada
+URL:https://www.gayout.com/usa-canada/canada/montreal/events/glam-gam-produ
+ ctions-presents-tits-the-season-3-the-unholy-trinity-2026-12-12
+DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
+ organizer posted C$25 flash price before Nov 28\; current listed price aft
+ er sale C$35). Time not listed\; date confirmed by organizer's public cast
+  announcements and public event listings. Burlesque holiday pageant fundra
+ iser. Event URL: https://www.gayout.com/usa-canada/canada/montreal/events/
+ glam-gam-productions-presents-tits-the-season-3-the-unholy-trinity-2026-12
+ -12
+END:VEVENT
 END:VCALENDAR
