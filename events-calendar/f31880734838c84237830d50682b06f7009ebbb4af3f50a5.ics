@@ -850,4 +850,18 @@ DESCRIPTION:Source: BLUF Montréal. Price: Not listed. Monthly leather-comm
  Event URL: https://qcal.app/event/bluf-montreal-rencontre-mensuelle-monthl
  y-gathering-montreal-quebec-ca?date=2026-12-11
 END:VEVENT
+BEGIN:VEVENT
+UID:lorageclubwhiteballfrostededition-2026-12-19@mtl-events
+DTSTAMP:20261206T201418Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:L'Orage Club: WHITE BALL – FROSTED EDITION
+LOCATION:L’Orage Club\, 7700 12e Avenue\, Montréal\, QC H2A 2Y7\, Canada
+URL:https://www.orage.club/en/post/saturday-dec-19th-2026
+DESCRIPTION:Source: L’Orage Club. Time not listed. Price: not listed. Mem
+ bership required. Saturday evenings reserved for couples and single women.
+  Dress code: white outfits\, shimmering fabrics\, sequins\, sparkling jewe
+ llery and frosted accessories. Event URL: https://www.orage.club/en/post/s
+ aturday-dec-19th-2026
+END:VEVENT
 END:VCALENDAR
