@@ -23,6 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 
+
 UID:20261211-tension-nastie-nights-creativity-unbound@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261211T200000
@@ -34,6 +35,7 @@ DESCRIPTION:18+ play party. Listed price $30. Source: https://18.boucle.eve
  nts/en/play-parties
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:20261211-opalace-kinkster-land-mischief-after-dark@mtl-events
 DTSTAMP:20261126T210000Z
@@ -47,6 +49,7 @@ DESCRIPTION:18+ play party. Venue/address and price not listed in the acces
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261212-organisation-anti-xmas@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261212T220000
@@ -59,6 +62,7 @@ DESCRIPTION:Source: Freaky Fishies. Price: C$11.98–22.63. Kinky anti-Chri
 URL:https://oazis.app/en/event/anti-xmas
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:20261212-club-phoenix-souper-de-no-l@mtl-events
 DTSTAMP:20261126T210000Z
@@ -74,6 +78,7 @@ DESCRIPTION:Club Phoenix holiday dinner/social. Members free with reservati
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261212-opalace-protocol-academy-obedience-ball@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261212T210000
@@ -87,6 +92,7 @@ DESCRIPTION:18+ fetish event. Listed price $29.46. Source: https://18.boucl
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261212-tension-rope-social@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261212T163000
@@ -99,6 +105,7 @@ DESCRIPTION:Free rope social. Source: https://18.boucle.events/en/montreal/
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261219-opalace-taste-of-bdsm@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261219T200000
@@ -110,6 +117,7 @@ DESCRIPTION:18+ fetish club night. Listed price $29.46\; location to be con
  firmed. Source: https://18.boucle.events/en/soirees-club
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:20261220-club-phoenix-soir-e-phoenix-evening@mtl-events
 DTSTAMP:20261126T210000Z
@@ -125,6 +133,7 @@ DESCRIPTION:Relaxed social evening for leather\, latex and gear enthusiasts
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261225-tension-misfit-knotty-x-mas-potluck-chill-@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261225T180000
@@ -137,6 +146,7 @@ DESCRIPTION:Free community munch/potluck and chill. Source: https://18.bouc
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:20261230-tension-hypno-235-en-mantras@mtl-events
 DTSTAMP:20261126T210000Z
 DTSTART;TZID=America/Toronto:20261230T180000
@@ -148,6 +158,7 @@ DESCRIPTION:18+ English-language hypnosis workshop. Listed price $40. Sourc
  e: https://18.boucle.events/en/events/montreal/hypno-235-en-mantras
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:20261231-cirque-de-boudoir-carnavalesque-nye-2027@mtl-events
 DTSTAMP:20261126T210000Z
@@ -165,6 +176,7 @@ DESCRIPTION:18+ New Year's Eve fetish/circus party. Doors 20:45. Themed dre
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-nawajutsuthetechnicalartofrope-2026-12-06@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261206T160000
@@ -180,6 +192,7 @@ DESCRIPTION:Source: Tension\nPrice: $60\nDress code / audience / rules: 18+
  -of-rope
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-hypnofrfondamentauxdelhypnosehypnosisfundamentals-2026-12-07@mt
  l-events
@@ -199,6 +212,7 @@ DESCRIPTION:Source: Tension\nPrice: $40\nDress code / audience / rules: 18+
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-theinfamoushilariousnotorioussinglecolumngameselftie-2026-12-08
  @mtl-events
 DTSTAMP:20261129T202523Z
@@ -216,6 +230,7 @@ DESCRIPTION:Source: Tension\nPrice: $75\nDress code / audience / rules: 18+
  -single-column-game-selftie
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-floorplayjeuxausolmessingwiththeuniversetyingwithdiamonds-2026-
  12-09@mtl-events
@@ -235,6 +250,7 @@ DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-bespokeropeshapeproportionandtailoringyourties-2026-12-10@mtl-e
  vents
 DTSTAMP:20261129T202523Z
@@ -252,6 +268,7 @@ DESCRIPTION:Source: Tension\nPrice: $90 per duo\nDress code / audience / ru
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-uplineclassecourssurleslignesdesuspension-2026-12-12@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261212T130000
@@ -268,6 +285,7 @@ DESCRIPTION:Source: Tension\nPrice: $60\nDress code / audience / rules: 18+
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-bondagelifedrawing-2026-12-13@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261213T140000
@@ -280,6 +298,7 @@ DESCRIPTION:Source: Tension\nPrice: $20\nDress code / audience / rules: 18+
  ents/fr/events/montreal/bondage-life-drawing
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-hypno127enapprofondissementdeepeners-2026-12-14@mtl-events
 DTSTAMP:20261129T202523Z
@@ -297,6 +316,7 @@ DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-floorplayjeuxausolgladiatorsuitsstructurechaos-2026-12-16@mtl-e
  vents
 DTSTAMP:20261129T202523Z
@@ -313,6 +333,7 @@ DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
  /fr/events/floorplay-jeux-au-sol-gladiator-suits-structure-chaos
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-hypno106eneroticismandmetaphorsforcontrolinerotichypnosis-2026-
  12-21@mtl-events
@@ -332,6 +353,7 @@ DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-floorplayjeuxausolintentionalitybodymanipulationropecare-2026-1
  2-23@mtl-events
 DTSTAMP:20261129T202523Z
@@ -350,6 +372,7 @@ DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-bondagelifedrawing-2026-12-27@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261227T140000
@@ -362,6 +385,7 @@ DESCRIPTION:Source: Tension\nPrice: $20\nDress code / audience / rules: 18+
  ents/fr/events/montreal/bondage-life-drawing
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-hypno156ensoumissionhypnotiquehypnosubmission-2026-12-28@mtl-ev
  ents
@@ -381,6 +405,7 @@ DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-floorplayjeuxausolgettingoverandunderyourskin-2026-12-30@mtl-ev
  ents
 DTSTAMP:20261129T202523Z
@@ -397,6 +422,7 @@ DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-introtostrangulationakachoking-2027-01-09@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20270109T150000
@@ -411,6 +437,7 @@ DESCRIPTION:Source: Tension\nPrice: $30 observer / $60 paired ticket\nDress
  ation-aka-choking
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:tension-fondamentauxintropourcouplesfrancais-2026-12-27@mtl-events
 DTSTAMP:20261129T202523Z
@@ -428,6 +455,7 @@ DESCRIPTION:Source: Tension\nPrice: $80\nDress code / audience / rules: 18+
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:opalace-explorechillplaymadsropes-2026-12-10@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261210T190000
@@ -442,6 +470,7 @@ DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
  2026-12-10
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:opalace-protocolacademybeyondprotocol-2026-12-12@mtl-events
 DTSTAMP:20261129T202523Z
@@ -458,6 +487,7 @@ DESCRIPTION:Source: Opalace\nPrice: Price not listed\nDress code / audience
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:opalace-explorechillplaylittlespetstakeover-2026-12-17@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261217T190000
@@ -472,6 +502,7 @@ DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
  xplore-chill-play-littles-pets-takeover-2026-12-17
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:opalace-noelaudonjonopalacechristmasparty2026-2026-12-26@mtl-events
 DTSTAMP:20261129T202523Z
@@ -488,6 +519,7 @@ DESCRIPTION:Source: Opalace\nPrice: $25 + fees ($25.63 listed)\nDress code
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:opalace-explorechillplaydevilstouchfireplay-2027-01-21@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20270121T190000
@@ -503,6 +535,7 @@ DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:opalace-explorechillplaydeepimpactplay-2027-01-28@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20270128T190000
@@ -517,6 +550,7 @@ DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
  7-01-28
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:clubluxuria-ladiesnightwhitechristmascanadiansexymaledancers-2026-12-11
  @mtl-events
@@ -536,6 +570,7 @@ DESCRIPTION:Source: Club Luxuria\nPrice: Couples $30\; women alone $20\; VI
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:clubluxuria-levillagegivrelenoelblancduluxuria-2026-12-12@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261212T180000
@@ -551,6 +586,7 @@ DESCRIPTION:Source: Club Luxuria\nPrice: Couples $55\; women alone $10\; VI
  a/event-details/le-village-givre-le-noel-blanc-du-luxuria
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:clubluxuria-extravaganzanewyearseve2027-2026-12-31@mtl-events
 DTSTAMP:20261129T202523Z
@@ -568,6 +604,7 @@ DESCRIPTION:Source: Club Luxuria\nPrice: Couples $75\; women alone $25\; di
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:lorageclub-samedisatlorage-2026-12-26@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261226T213000
@@ -583,6 +620,7 @@ DESCRIPTION:Source: L'Orage Club\nPrice: Entry price not listed\; annual me
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:cafecleopatre-candyasscabaretbeyond100-2026-12-18@mtl-events
 DTSTAMP:20261129T202523Z
 DTSTART;TZID=America/Toronto:20261218T210000
@@ -596,6 +634,7 @@ DESCRIPTION:Source: Café Cléopâtre\nPrice: $22–$120.98\nDress code / a
  ttps://stayhappening.com/e/candyass-cabaret-beyond-100-E118SB7KTDXN6
 END:VEVENT
 BEGIN:VEVENT
+
 
 UID:davidebunnyguts-berlintechnoboxingday2026-2026-12-26@mtl-events
 DTSTAMP:20261129T202523Z
@@ -614,6 +653,7 @@ DESCRIPTION:Source: Davidé / Bunnyguts\nPrice: $20 first release\; $25 fin
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:cafecleopatre-candyass-cabaret-beyond-100-2026-12-18@mtl-events
 DTSTAMP:20261129T205304Z
 DTSTART;TZID=America/Toronto:20261218T210000
@@ -630,6 +670,7 @@ DESCRIPTION:Source: Café Cléopâtre; Price: C$22-C$120.98; cabaret and va
 END:VEVENT
 BEGIN:VEVENT
 
+
 UID:tension-soiree-shibari-2026-12-26@mtl-events
 DTSTAMP:20261129T205304Z
 DTSTART;TZID=America/Toronto:20261226T200000
@@ -642,6 +683,7 @@ DESCRIPTION:Source: Tension. Price: C$35. 18+ rope jam with shibari perform
  RL: https://18.boucle.events/en/events/montreal/soiree-shibari
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionopenspace-2026-12-10@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20261210T180000
@@ -653,6 +695,7 @@ DESCRIPTION:Source: Tension. Price: C$12. 18+ rope jam\; no wheelchair acce
  ss listed. Event URL: https://18.boucle.events/en/lieux/montreal/tension
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionhowtotreatrope-2026-12-12@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20261212T130000
@@ -664,6 +707,7 @@ DESCRIPTION:Source: Tension. Price: Free. 18+ kink workshop. Event URL: htt
  ps://18.boucle.events/en/lieux/montreal/tension
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionboundtoconnectcreatingattachments-2026-12-16@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20261216T180000
@@ -675,6 +719,7 @@ DESCRIPTION:Source: Tension. Price: C$12. 18+ rope jam. Event URL: https://
  18.boucle.events/en/lieux/montreal/tension
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionmensropenightmensropenightdecember-2026-12-18@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20261218T180000
@@ -686,6 +731,7 @@ DESCRIPTION:Source: Tension / Men's Rope Night. Price: C$20 + tax. 18+ rope
   jam. Event URL: https://18.boucle.events/en/lieux/montreal/tension
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionfrixionhypnoenhypnosisfundamentals-2027-01-04@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20270104T180000
@@ -698,6 +744,7 @@ DESCRIPTION:Source: Tension / Frixion. Price: C$40. 18+ English-language hy
  eal/ateliers
 END:VEVENT
 BEGIN:VEVENT
+
 UID:opalaceexplorechillplaymadsropes-2027-01-08@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20270108T190000
@@ -712,6 +759,7 @@ DESCRIPTION:Source: Opalace. Price: C$20 + taxes/fees. Rope workshop\, soci
  explore-chill-play-devils-ropes-2026-12-10-19-00
 END:VEVENT
 BEGIN:VEVENT
+
 UID:tensionshibarire-2027-01-29@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20270129T203000
@@ -723,6 +771,7 @@ DESCRIPTION:Source: Tension. Price: C$25. 18+ rope jam. Event URL: https://
  18.boucle.events/en/lieux/montreal/tension
 END:VEVENT
 BEGIN:VEVENT
+
 UID:opalaceleroyaumedopalesoireemedievale-2027-01-30@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20270130T200000
@@ -736,6 +785,7 @@ DESCRIPTION:Source: Opalace. Price: C$25 + taxes/fees. 18+ play party\; med
  etails/le-royaume-dopale-soiree-medievale-2027-01-30-20-00
 END:VEVENT
 BEGIN:VEVENT
+
 UID:cabaretdecuriositeseveofsinwanderingsouls-2026-12-29@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;TZID=America/Toronto:20261229T190000
@@ -751,6 +801,7 @@ DESCRIPTION:Source: Cabaret de Curiosités. Price: Not listed. Fetish eveni
  ent-details/eve-of-sin-wandering-souls
 END:VEVENT
 BEGIN:VEVENT
+
 UID:lorageclubpubliquedisgraceno86-2027-01-01@mtl-events
 DTSTAMP:20261206T201418Z
 DTSTART;VALUE=DATE:20270101
@@ -765,5 +816,37 @@ DESCRIPTION:Source: L'Orage Club. Price: Couples C$90\; single woman C$35\;
  n black city clothes\, no jeans/sports shoes/T-shirts/tank tops. Explicit 
  sexual activity may be visible\; consent and respect required. No photos o
  r phones. Event URL: https://www.orage.club/en/post/friday-january-1-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:blufmontrealblufmontrealchristmasdinnerandmonthlymeetup-2026-12-11@mtl-
+ events
+DTSTAMP:20261206T201418Z
+DTSTART;TZID=America/Toronto:20261211T180000
+DTEND;TZID=America/Toronto:20261211T220000
+SUMMARY:BLUF Montréal: BLUF Montréal: Christmas Dinner and Monthly Meetup
+LOCATION:Restaurant Notre-Boeuf-de-Grâce\, 1302 Rue Sainte-Catherine Est\,
+  Montréal\, QC\, Canada
+URL:https://boucle.events/en/events/montreal/bluf-montreal-souper-de-noel-e
+ t-rencontre-mensuelle-2026-12-11
+DESCRIPTION:Source: BLUF Montréal. Price: Not listed. Leather-community so
+ cial dinner 18:00–20:00\, followed by monthly meetup at Bar Le Stud 20:0
+ 0–22:00. Audience: gay men. BLUF dress code mandatory\; no play on site.
+  Event URL: https://boucle.events/en/events/montreal/bluf-montreal-souper-
+ de-noel-et-rencontre-mensuelle-2026-12-11
+END:VEVENT
+BEGIN:VEVENT
+UID:blufmontrealblufmontrealmonthlygathering-2027-01-08@mtl-events
+DTSTAMP:20261206T201418Z
+DTSTART;TZID=America/Toronto:20270108T200000
+DTEND;TZID=America/Toronto:20270108T220000
+SUMMARY:BLUF Montréal: BLUF Montréal: Monthly Gathering
+LOCATION:Bar Le Stud\, 1812 Rue Sainte-Catherine Est\, Montréal\, QC\, Can
+ ada
+URL:https://qcal.app/event/bluf-montreal-rencontre-mensuelle-monthly-gather
+ ing-montreal-quebec-ca?date=2026-12-11
+DESCRIPTION:Source: BLUF Montréal. Price: Not listed. Monthly leather-comm
+ unity gathering for gay men. BLUF dress code mandatory\; no play on site. 
+ Event URL: https://qcal.app/event/bluf-montreal-rencontre-mensuelle-monthl
+ y-gathering-montreal-quebec-ca?date=2026-12-11
 END:VEVENT
 END:VCALENDAR
