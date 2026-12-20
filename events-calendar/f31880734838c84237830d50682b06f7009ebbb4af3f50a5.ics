@@ -441,4 +441,17 @@ URL:https://boucle.events/en?suite=1
 DESCRIPTION:C$60\; kink workshop. Event URL: https://boucle.events/en?suite
  =1
 END:VEVENT
+BEGIN:VEVENT
+UID:tensionfrixionhypnoenhypnosisfundamentals-2027-01-04@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=America/Toronto:20270104T180000
+DTEND;TZID=America/Toronto:20270104T210000
+SUMMARY:Tension / Frixion: Hypno - EN - Hypnosis Fundamentals
+LOCATION:Frixion\, Montréal\, QC\, Canada (street address not listed)
+URL:https://18.boucle.events/en/events/montreal/hypno-en-hypnosis-fundament
+ als-fondamentaux-de-lhypnose
+DESCRIPTION:C$40\; 18+ English-language hypnosis fundamentals workshop. Eve
+ nt URL: https://18.boucle.events/en/events/montreal/hypno-en-hypnosis-fund
+ amentals-fondamentaux-de-lhypnose
+END:VEVENT
 END:VCALENDAR
