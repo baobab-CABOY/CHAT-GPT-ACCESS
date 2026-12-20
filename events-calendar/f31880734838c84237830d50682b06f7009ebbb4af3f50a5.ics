@@ -22,907 +22,423 @@ TZNAME:EST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-
-
-UID:20261211-tension-nastie-nights-creativity-unbound@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261211T200000
-DTEND;TZID=America/Toronto:20261212T010000
-SUMMARY:Tension: Nastie Nights - Creativity Unbound
-LOCATION:Tension\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/play-parties
-DESCRIPTION:18+ play party. Listed price $30. Source: https://18.boucle.eve
- nts/en/play-parties
+UID:2a6c79b025ee986449574aedb473@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261220T120000
+DTEND;TZID=TZID:America/Toronto:20261220T180000
+SUMMARY:Tension: Kinky Craft Fair: Holiday Edition
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://tensionmtl.ca/blogs/news/kinky-craft-fair-holiday-edition
+DESCRIPTION:Free\; experience sessions nominal fee. Holiday market with kin
+ ky makers and live rope\; all curious visitors welcome. Event URL: https:/
+ /tensionmtl.ca/blogs/news/kinky-craft-fair-holiday-edition
 END:VEVENT
 BEGIN:VEVENT
-
-
-UID:20261211-opalace-kinkster-land-mischief-after-dark@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261211T210000
-DTEND;TZID=America/Toronto:20261212T030000
-SUMMARY:Opalace / Kinkster Land: Mischief After Dark
-LOCATION:Venue to be confirmed\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/play-parties
-DESCRIPTION:18+ play party. Venue/address and price not listed in the acces
- sible listing. Source: https://18.boucle.events/en/play-parties
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261212-organisation-anti-xmas@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261212T220000
-DTEND;TZID=America/Toronto:20261213T030000
-SUMMARY:Freaky Fishies: Anti-Xmas
-LOCATION:Piranha Bar\, Montréal\, QC\, Canada
-DESCRIPTION:Source: Freaky Fishies. Price: C$11.98–22.63. Kinky anti-Chri
- stmas night with dark electro, live performances and play spaces. Event UR
- L: https://oazis.app/en/event/anti-xmas
-URL:https://oazis.app/en/event/anti-xmas
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261212-club-phoenix-souper-de-no-l@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261212T160000
-DTEND;TZID=America/Toronto:20261213T010000
-SUMMARY:Club Phoenix: SOUPER DE NOËL
-LOCATION:Tension (Game in Gear)\, 1410 rue Wolfe\, Montréal\, QC H2L 3J4\,
-  Canada
-URL:https://clubphoenixmtl.com/event/souper-de-noel/
-DESCRIPTION:Club Phoenix holiday dinner/social. Members free with reservati
- on\; non-members $40. Additional details to come. Source: https://clubphoe
- nixmtl.com/event/souper-de-noel/
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261212-opalace-protocol-academy-obedience-ball@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261212T210000
-DTEND;TZID=America/Toronto:20261213T030000
-SUMMARY:Opalace: Protocol Academy : Obedience Ball
-LOCATION:Opalace\, Montréal\, QC\, Canada (address shared after registrati
- on)
-URL:https://18.boucle.events/en/soirees-club
-DESCRIPTION:18+ fetish event. Listed price $29.46. Source: https://18.boucl
- e.events/en/soirees-club
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261212-tension-rope-social@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261212T163000
-DTEND;TZID=America/Toronto:20261212T180000
-SUMMARY:Tension: Rope Social
-LOCATION:Tension\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/montreal/corde
-DESCRIPTION:Free rope social. Source: https://18.boucle.events/en/montreal/
- corde
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261219-opalace-taste-of-bdsm@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261219T200000
-DTEND;TZID=America/Toronto:20261220T020000
-SUMMARY:Opalace: Taste of BDSM
-LOCATION:Venue to be confirmed\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/soirees-club
-DESCRIPTION:18+ fetish club night. Listed price $29.46\; location to be con
- firmed. Source: https://18.boucle.events/en/soirees-club
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261220-club-phoenix-soir-e-phoenix-evening@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261220T170000
-DTEND;TZID=America/Toronto:20261220T190000
-SUMMARY:Club Phoenix: Soirée Phoenix Evening
-LOCATION:Aigle Noir\, 1315 Rue Sainte-Catherine East\, Montréal\, QC H2L 2
- H4\, Canada
-URL:https://clubphoenixmtl.com/event/soiree-phoenix-evening-9/
-DESCRIPTION:Relaxed social evening for leather\, latex and gear enthusiasts
- . Price not listed. Source: https://clubphoenixmtl.com/event/soiree-phoeni
- x-evening-9/
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261225-tension-misfit-knotty-x-mas-potluck-chill-@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261225T180000
-DTEND;TZID=America/Toronto:20261226T010000
-SUMMARY:Tension: Misfit Knotty X-Mas (Potluck & Chill)
-LOCATION:Tension\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/organisations/montreal/tension
-DESCRIPTION:Free community munch/potluck and chill. Source: https://18.bouc
- le.events/en/organisations/montreal/tension
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261230-tension-hypno-235-en-mantras@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261230T180000
-DTEND;TZID=America/Toronto:20261230T210000
-SUMMARY:Tension: Hypno - 235 - EN - Mantras
-LOCATION:The Cats Lounge\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/events/montreal/hypno-235-en-mantras
-DESCRIPTION:18+ English-language hypnosis workshop. Listed price $40. Sourc
- e: https://18.boucle.events/en/events/montreal/hypno-235-en-mantras
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:20261231-cirque-de-boudoir-carnavalesque-nye-2027@mtl-events
-DTSTAMP:20261126T210000Z
-DTSTART;TZID=America/Toronto:20261231T210000
-DTEND;TZID=America/Toronto:20270101T030000
-SUMMARY:Cirque de Boudoir: CARNAVALESQUE NYE 2027
-LOCATION:Théâtre Paradoxe\, 5959 Boulevard Monk\, Montréal\, QC H4E 3H5\
- , Canada
-URL:https://www.eventbrite.ca/e/cirque-de-boudoir-carnavalesque-nye-2027-ti
- ckets-2004077506771?aff=CDB
-DESCRIPTION:18+ New Year's Eve fetish/circus party. Doors 20:45. Themed dre
- ss-up event\; theme: Strip Carnival. Price depends on ticket tier. Source:
-  https://www.eventbrite.ca/e/cirque-de-boudoir-carnava-lesque-nye-2027-tic
- kets-2004077506771?aff=CDB
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-nawajutsuthetechnicalartofrope-2026-12-06@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261206T160000
-DTEND;TZID=America/Toronto:20261206T180000
-SUMMARY:Tension: NAWAJUTSU: THE TECHNICAL ART OF ROPE
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/en/events/montreal/nawajutsu-the-technical-art
- -of-rope
-DESCRIPTION:Source: Tension\nPrice: $60\nDress code / audience / rules: 18+
- \; monthly rope class\; Fundamentals plus one rope prerequisite.\nEvent UR
- L: https://18.boucle.events/en/events/montreal/nawajutsu-the-technical-art
- -of-rope
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-hypnofrfondamentauxdelhypnosehypnosisfundamentals-2026-12-07@mt
- l-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261207T180000
-DTEND;TZID=America/Toronto:20261207T210000
-SUMMARY:Tension: Hypno - FR - Fondamentaux de l'hypnose / Hypnosis Fundamen
- tals
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/evenements/montreal/hypno-fr-fondamentaux-d
- e-lhypnose-hypnosis-fundamentals
-DESCRIPTION:Source: Tension\nPrice: $40\nDress code / audience / rules: 18+
- \; French-language hypnosis fundamentals.\nEvent URL: https://18.boucle.ev
- ents/fr/evenements/montreal/hypno-fr-fondamentaux-de-lhypnose-hypnosis-fun
- damentals
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-theinfamoushilariousnotorioussinglecolumngameselftie-2026-12-08
- @mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261208T183000
-DTEND;TZID=America/Toronto:20261208T213000
-SUMMARY:Tension: The (Infamous Hilarious Notorious) Single Column Game (sel
- ftie)
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/evenements/montreal/the-infamous-hilarious-
- notorious-single-column-game-selftie
-DESCRIPTION:Source: Tension\nPrice: $75\nDress code / audience / rules: 18+
- \; self-tie\; know a non-collapsible single-column tie.\nEvent URL: https:
- //18.boucle.events/fr/evenements/montreal/the-infamous-hilarious-notorious
- -single-column-game-selftie
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-floorplayjeuxausolmessingwiththeuniversetyingwithdiamonds-2026-
- 12-09@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261209T180000
-DTEND;TZID=America/Toronto:20261209T210000
-SUMMARY:Tension: Floorplay / Jeux au sol - Messing with the Universe - Tyin
- g with diamonds
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/floorplay-jeux-au-sol-messing-with-t
- he-universe-tying-with-diamonds
-DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
- les: 18+\; Fundamentals prerequisite.\nEvent URL: https://18.boucle.events
- /fr/events/floorplay-jeux-au-sol-messing-with-the-universe-tying-with-diam
- onds
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-bespokeropeshapeproportionandtailoringyourties-2026-12-10@mtl-e
- vents
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261210T183000
-DTEND;TZID=America/Toronto:20261210T213000
-SUMMARY:Tension: Bespoke Rope: Shape\, Proportion\, and Tailoring Your Ties
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/montreal/bespoke-rope-shape-proporti
- on-and-tailoring-your-ties
-DESCRIPTION:Source: Tension\nPrice: $90 per duo\nDress code / audience / ru
- les: 18+\; lecture and tie-along\; open level.\nEvent URL: https://18.bouc
- le.events/fr/events/montreal/bespoke-rope-shape-proportion-and-tailoring-y
- our-ties
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-uplineclassecourssurleslignesdesuspension-2026-12-12@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261212T130000
-DTEND;TZID=America/Toronto:20261212T160000
-SUMMARY:Tension: Upline classe - Cours sur les Lignes de suspension
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/en/events/montreal/upline-classe-cours-sur-les
- -lignes-de-suspension
-DESCRIPTION:Source: Tension\nPrice: $60\nDress code / audience / rules: 18+
- \; suspension-line fundamentals\; no partner required.\nEvent URL: https:/
- /18.boucle.events/en/events/montreal/upline-classe-cours-sur-les-lignes-de
- -suspension
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-bondagelifedrawing-2026-12-13@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261213T140000
-DTEND;TZID=America/Toronto:20261213T160000
-SUMMARY:Tension: Bondage Life Drawing
-LOCATION:Frixion\, Montréal\, Canada (address not public)
-URL:https://18.boucle.events/fr/events/montreal/bondage-life-drawing
-DESCRIPTION:Source: Tension\nPrice: $20\nDress code / audience / rules: 18+
- \; bring drawing materials\; doors 13:30.\nEvent URL: https://18.boucle.ev
- ents/fr/events/montreal/bondage-life-drawing
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-hypno127enapprofondissementdeepeners-2026-12-14@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261214T180000
-DTEND;TZID=America/Toronto:20261214T210000
-SUMMARY:Tension: Hypno - 127 – EN - Approfondissement / Deepeners
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/hypno-127-en-approfondissement-deepe
- ners
-DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
- s: 18+\; English\; class plus practice $40 or practice-only $20.\nEvent UR
- L: https://18.boucle.events/fr/events/hypno-127-en-approfondissement-deepe
- ners
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-floorplayjeuxausolgladiatorsuitsstructurechaos-2026-12-16@mtl-e
- vents
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261216T180000
-DTEND;TZID=America/Toronto:20261216T210000
-SUMMARY:Tension: Floorplay / Jeux au sol - Gladiator suits | Structure & Ch
- aos
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/floorplay-jeux-au-sol-gladiator-suit
- s-structure-chaos
-DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
- les: 18+\; Fundamentals prerequisite.\nEvent URL: https://18.boucle.events
- /fr/events/floorplay-jeux-au-sol-gladiator-suits-structure-chaos
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-hypno106eneroticismandmetaphorsforcontrolinerotichypnosis-2026-
- 12-21@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261221T180000
-DTEND;TZID=America/Toronto:20261221T210000
+UID:8e78ddb401f7f6e846b2d85f7603@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261221T180000
+DTEND;TZID=TZID:America/Toronto:20261221T210000
 SUMMARY:Tension: Hypno - 106 – EN - Eroticism and Metaphors for Control i
  n Erotic Hypnosis
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/hypno-106-en-eroticism-and-metaphors
- -for-control-in-erotic-hypnosis
-DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
- s: 18+\; English\; class plus practice $40 or practice-only $20.\nEvent UR
- L: https://18.boucle.events/fr/events/hypno-106-en-eroticism-and-metaphors
- -for-control-in-erotic-hypnosis
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/fr/events/montreal/hypno-106-en-eroticism-and-
+ metaphors-for-control-in-erotic-hypnosis
+DESCRIPTION:C$20–40\; 18+\; English hypnosis class/practice. Event URL: h
+ ttps://18.boucle.events/fr/events/montreal/hypno-106-en-eroticism-and-meta
+ phors-for-control-in-erotic-hypnosis
 END:VEVENT
 BEGIN:VEVENT
-
-
-UID:tension-floorplayjeuxausolintentionalitybodymanipulationropecare-2026-1
- 2-23@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261223T180000
-DTEND;TZID=America/Toronto:20261223T210000
-SUMMARY:Tension: Floorplay / Jeux au sol - Intentionality\, body manipulati
- on & Rope care
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
+UID:0073c4a98fa2ca7c4be170fc320d@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261223T180000
+DTEND;TZID=TZID:America/Toronto:20261223T210000
+SUMMARY:Tension: Floorplay - Intentionality\, body manipulation & Rope care
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
 URL:https://18.boucle.events/fr/events/montreal/floorplay-jeux-au-sol-inten
  tionality-body-manipulation-rope-care
-DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
- les: 18+\; Fundamentals prerequisite.\nEvent URL: https://18.boucle.events
- /fr/events/montreal/floorplay-jeux-au-sol-intentionality-body-manipulation
- -rope-care
+DESCRIPTION:C$60 per duo\; 18+\; Fundamentals prerequisite. Event URL: http
+ s://18.boucle.events/fr/events/montreal/floorplay-jeux-au-sol-intentionali
+ ty-body-manipulation-rope-care
 END:VEVENT
 BEGIN:VEVENT
-
-
-UID:tension-bondagelifedrawing-2026-12-27@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261227T140000
-DTEND;TZID=America/Toronto:20261227T160000
-SUMMARY:Tension: Bondage Life Drawing
-LOCATION:Frixion\, Montréal\, Canada (address not public)
-URL:https://18.boucle.events/fr/events/montreal/bondage-life-drawing
-DESCRIPTION:Source: Tension\nPrice: $20\nDress code / audience / rules: 18+
- \; bring drawing materials\; doors 13:30.\nEvent URL: https://18.boucle.ev
- ents/fr/events/montreal/bondage-life-drawing
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-hypno156ensoumissionhypnotiquehypnosubmission-2026-12-28@mtl-ev
- ents
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261228T180000
-DTEND;TZID=America/Toronto:20261228T210000
-SUMMARY:Tension: Hypno - 156 – EN - Soumission Hypnotique / Hypno Submiss
- ion
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/hypno-156-en-soumission-hypnotique-h
- ypno-submission
-DESCRIPTION:Source: Tension\nPrice: $20–$40\nDress code / audience / rule
- s: 18+\; English\; class plus practice $40 or practice-only $20.\nEvent UR
- L: https://18.boucle.events/fr/events/hypno-156-en-soumission-hypnotique-h
- ypno-submission
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-floorplayjeuxausolgettingoverandunderyourskin-2026-12-30@mtl-ev
- ents
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261230T180000
-DTEND;TZID=America/Toronto:20261230T210000
-SUMMARY:Tension: Floorplay / Jeux au sol - Getting over and under your skin
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/floorplay-jeux-au-sol-getting-over-a
- nd-under-your-skin
-DESCRIPTION:Source: Tension\nPrice: $60 per duo\nDress code / audience / ru
- les: 18+\; Fundamentals prerequisite.\nEvent URL: https://18.boucle.events
- /fr/events/floorplay-jeux-au-sol-getting-over-and-under-your-skin
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-introtostrangulationakachoking-2027-01-09@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20270109T150000
-DTEND;TZID=America/Toronto:20270109T173000
-SUMMARY:Tension: Intro to Strangulation AKA Choking
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/fr/events/intro-to-strangulation-aka-choking
-DESCRIPTION:Source: Tension\nPrice: $30 observer / $60 paired ticket\nDress
-  code / audience / rules: 18+ English risk-mitigation workshop\; optional 
- practice.\nEvent URL: https://18.boucle.events/fr/events/intro-to-strangul
- ation-aka-choking
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:tension-fondamentauxintropourcouplesfrancais-2026-12-27@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261227T123000
-DTEND;TZID=America/Toronto:20261227T173000
-SUMMARY:Tension: Fondamentaux - INTRO pour couples - FRANCAIS
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC H2L 2G6\, Can
- ada
-URL:https://18.boucle.events/en/events/montreal/fondamentaux-intro-pour-cou
- ples-francais
-DESCRIPTION:Source: Tension\nPrice: $80\nDress code / audience / rules: 18+
-  French introductory class for couples\; price now listed as $80.\nEvent U
- RL: https://18.boucle.events/en/events/montreal/fondamentaux-intro-pour-co
- uples-francais
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-explorechillplaymadsropes-2026-12-10@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261210T190000
-DTEND;TZID=America/Toronto:20261210T230000
-SUMMARY:Opalace: Explore\, chill & play : Mad's Ropes
-LOCATION:Opalace\, Montréal\, Canada (address shared after registration)
-URL:https://18.boucle.events/fr/evenements/montreal/explore-chill-play-mads
- -ropes-2026-12-10
-DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
-  audience / rules: 18+\; social\, rope workshop and play.\nEvent URL: http
- s://18.boucle.events/fr/evenements/montreal/explore-chill-play-mads-ropes-
- 2026-12-10
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-protocolacademybeyondprotocol-2026-12-12@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261212T140000
-DTEND;TZID=America/Toronto:20261212T163000
-SUMMARY:Opalace: Protocol Academy : Beyond Protocol
-LOCATION:Opalace\, Montréal\, Canada (address sent after ticket purchase)
-URL:https://18.boucle.events/fr/evenements/canada/protocol-academy-beyond-p
- rotocol-2026-12-12
-DESCRIPTION:Source: Opalace\nPrice: Price not listed\nDress code / audience
-  / rules: 18+ English workshop on sustaining D/s dynamics through life cha
- llenges.\nEvent URL: https://18.boucle.events/fr/evenements/canada/protoco
- l-academy-beyond-protocol-2026-12-12
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-explorechillplaylittlespetstakeover-2026-12-17@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261217T190000
-DTEND;TZID=America/Toronto:20261217T230000
-SUMMARY:Opalace: Explore\, Chill & Play : Littles & Pets Takeover
-LOCATION:Opalace\, Montréal\, Canada (address shared after registration)
-URL:https://18.boucle.events/fr/evenements/montreal/explore-chill-play-litt
- les-pets-takeover-2026-12-17
-DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
-  audience / rules: 18+\; dress-up optional\; fetish/latex/leather/goth att
- ire welcome.\nEvent URL: https://18.boucle.events/fr/evenements/montreal/e
- xplore-chill-play-littles-pets-takeover-2026-12-17
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-noelaudonjonopalacechristmasparty2026-2026-12-26@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261226T200000
-DTEND;TZID=America/Toronto:20261227T020000
-SUMMARY:Opalace: Noel au donjon Opalace Christmas Party 2026
-LOCATION:Opalace\, Montréal\, Canada (address shared after registration)
-URL:https://18.boucle.events/fr/evenements/canada/noel-au-donjon-opalace-ch
- ristmas-party-2026-2026-12-26
-DESCRIPTION:Source: Opalace\nPrice: $25 + fees ($25.63 listed)\nDress code 
- / audience / rules: 18+\; festive or fetish attire\; outdoor shoes removed
-  at entrance.\nEvent URL: https://18.boucle.events/fr/evenements/canada/no
- el-au-donjon-opalace-christmas-party-2026-2026-12-26
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-explorechillplaydevilstouchfireplay-2027-01-21@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20270121T190000
-DTEND;TZID=America/Toronto:20270121T230000
-SUMMARY:Opalace: Explore\, chill & play - Devil's Touch : Fire Play
-LOCATION:Opalace\, Montréal\, Canada (address shared after registration)
-URL:https://www.opalace.org/event-details/explore-chill-play-devils-touch-f
- ire-play-2027-01-21-19-00
-DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
-  audience / rules: 18+\; social/play and fire-play workshop\; workshop sta
- rts 19:30.\nEvent URL: https://www.opalace.org/event-details/explore-chill
- -play-devils-touch-fire-play-2027-01-21-19-00
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:opalace-explorechillplaydeepimpactplay-2027-01-28@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20270128T190000
-DTEND;TZID=America/Toronto:20270128T230000
-SUMMARY:Opalace: Explore\, chill & play - Deep Impact Play
-LOCATION:Opalace\, Montréal\, Canada (address shared after registration)
-URL:https://18.boucle.events/fr/events/montreal/explore-chill-play-deep-imp
- act-play-2027-01-28
-DESCRIPTION:Source: Opalace\nPrice: $20 + fees ($23.58 total)\nDress code /
-  audience / rules: 18+\; social\, play and workshop.\nEvent URL: https://1
- 8.boucle.events/fr/events/montreal/explore-chill-play-deep-impact-play-202
- 7-01-28
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:clubluxuria-ladiesnightwhitechristmascanadiansexymaledancers-2026-12-11
- @mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261211T190000
-DTEND;TZID=America/Toronto:20261212T030000
-SUMMARY:Club Luxuria: 🔥 LADIES NIGHT — WHITE CHRISTMAS 🔥 CANADIAN S
- EXY MALE DANCERS
-LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
- N 1M4\, Canada
-URL:https://www.clubluxuria.ca/event-details/ladies-night-white-christmas-c
- anadian-sexy-male-dancers
-DESCRIPTION:Source: Club Luxuria\nPrice: Couples $30\; women alone $20\; VI
- P banquette $200\nDress code / audience / rules: Women-focused event with 
- Canadian Sexy Male Dancers.\nEvent URL: https://www.clubluxuria.ca/event-d
- etails/ladies-night-white-christmas-canadian-sexy-male-dancers
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:clubluxuria-levillagegivrelenoelblancduluxuria-2026-12-12@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261212T180000
-DTEND;TZID=America/Toronto:20261213T030000
-SUMMARY:Club Luxuria: LE VILLAGE GIVRÉ - LE NOËL BLANC DU LUXURIA
-LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
- N 1M4\, Canada
-URL:https://www.clubluxuria.ca/event-details/le-village-givre-le-noel-blanc
- -du-luxuria
-DESCRIPTION:Source: Club Luxuria\nPrice: Couples $55\; women alone $10\; VI
- P banquette $200\nDress code / audience / rules: Christmas/white-village t
- heme\; membership card not included.\nEvent URL: https://www.clubluxuria.c
- a/event-details/le-village-givre-le-noel-blanc-du-luxuria
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:clubluxuria-extravaganzanewyearseve2027-2026-12-31@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261231T180000
-DTEND;TZID=America/Toronto:20270101T030000
-SUMMARY:Club Luxuria: EXTRAVAGANZA New Years Eve 2027
-LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
- N 1M4\, Canada
-URL:https://en.clubluxuria.ca/event-details/extravaganza-new-years-eve-2027
-DESCRIPTION:Source: Club Luxuria\nPrice: Couples $75\; women alone $25\; di
- nner couple $80\; dinner woman $40\; VIP line skip $100\; VIP banquette $6
- 00\nDress code / audience / rules: Glamorous NYE\; membership card not inc
- luded\; dinner begins 19:00.\nEvent URL: https://en.clubluxuria.ca/event-d
- etails/extravaganza-new-years-eve-2027
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:lorageclub-samedisatlorage-2026-12-26@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261226T213000
-DTEND;TZID=America/Toronto:20261227T030000
-SUMMARY:L'Orage Club: Samedis at L’Orage
-LOCATION:L'Orage Club\, 7700 12e Av\, Montréal\, QC H2A 2Y7\, Canada
-URL:https://swingtap.fun/events/samedis-at-lorage-lorage-club-montreal-qc-2
- 026-12-26
-DESCRIPTION:Source: L'Orage Club\nPrice: Entry price not listed\; annual me
- mbership required\nDress code / audience / rules: Saturday night for coupl
- es and single women\; private club.\nEvent URL: https://swingtap.fun/event
- s/samedis-at-lorage-lorage-club-montreal-qc-2026-12-26
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:cafecleopatre-candyasscabaretbeyond100-2026-12-18@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261218T210000
-DTEND;TZID=America/Toronto:20261218T230000
-SUMMARY:Café Cléopâtre: Candyass Cabaret Beyond 100
-LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
- , Canada
-URL:https://stayhappening.com/e/candyass-cabaret-beyond-100-E118SB7KTDXN6
-DESCRIPTION:Source: Café Cléopâtre\nPrice: $22–$120.98\nDress code / a
- udience / rules: Cabaret/variety show\; no dress code shown.\nEvent URL: h
- ttps://stayhappening.com/e/candyass-cabaret-beyond-100-E118SB7KTDXN6
-END:VEVENT
-BEGIN:VEVENT
-
-
-UID:davidebunnyguts-berlintechnoboxingday2026-2026-12-26@mtl-events
-DTSTAMP:20261129T202523Z
-DTSTART;TZID=America/Toronto:20261226T220000
-DTEND;TZID=America/Toronto:20261227T030000
-SUMMARY:Davidé / Bunnyguts: BERLIN TECHNO - BOXING DAY 2026
+UID:beb075f6fe91d59bde41abebbabd@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261226T220000
+DTEND;TZID=TZID:America/Toronto:20261227T030000
+SUMMARY:Davide / Bunnyguts: BERLIN TECHNO - BOXING DAY 2026
 LOCATION:Cabaret Berlin\, 1982 Rue Sainte-Catherine Est\, Montréal\, QC H2
  K 2H7\, Canada
 URL:https://www.eventbrite.ca/e/berlin-techno-boxing-day-2026-tickets-20053
  44743109
-DESCRIPTION:Source: Davidé / Bunnyguts\nPrice: $20 first release\; $25 fin
- al\; $30 door\nDress code / audience / rules: Fetish/black techno dress co
- de\; all black\, harnesses\, latex\, PVC\, fishnet\; no photos.\nEvent URL
- : https://www.eventbrite.ca/e/berlin-techno-boxing-day-2026-tickets-200534
- 4743109
+DESCRIPTION:C$20 first release\; C$25 final\; C$30 door. 18+\; all-black/fe
+ tish dress code\; no photos. Event URL: https://www.eventbrite.ca/e/berlin
+ -techno-boxing-day-2026-tickets-2005344743109
 END:VEVENT
 BEGIN:VEVENT
-
-
-UID:cafecleopatre-candyass-cabaret-beyond-100-2026-12-18@mtl-events
-DTSTAMP:20261129T205304Z
-DTSTART;TZID=America/Toronto:20261218T210000
-DTEND;TZID=America/Toronto:20261218T230000
-SUMMARY:Café Cléopâtre: Candyass Cabaret Beyond 100
-LOCATION:Café Cléopâtre, 1230 Boulevard Saint-Laurent, Montréal, QC, Ca
- nada
-URL:https://stayhappening.com/e/candyass-cabaret-beyond-100-E118SB7KTDXN6
-DESCRIPTION:Source: Café Cléopâtre; Price: C$22-C$120.98; cabaret and va
- riety show; performers include Classy Clare, Penny Royale, Diane Labelle, 
- Leo Luxe, Velma Candyass and Miss Pretty Pretensious; doors 20:00, show 21
- :00-23:00; no dress code listed. Event URL: https://stayhappening.com/e/ca
- ndyass-cabaret-beyond-100-E118SB7KTDXN6
+UID:d4858a223c30afbcd248780247ad@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261227T140000
+DTEND;TZID=TZID:America/Toronto:20261227T160000
+SUMMARY:Tension: Bondage Life Drawing
+LOCATION:Frixion\, Montréal\, QC\, Canada (address not listed)
+URL:https://18.boucle.events/fr/events/montreal/bondage-life-drawing
+DESCRIPTION:C$20\; 18+\; bring drawing materials\; doors 13:30. Event URL: 
+ https://18.boucle.events/fr/events/montreal/bondage-life-drawing
 END:VEVENT
 BEGIN:VEVENT
-
-
-UID:tension-soiree-shibari-2026-12-26@mtl-events
-DTSTAMP:20261129T205304Z
-DTSTART;TZID=America/Toronto:20261226T200000
-DTEND;TZID=America/Toronto:20261226T223000
-SUMMARY:Tension: Soirée Shibari
-LOCATION:Tension, 1121 Sainte-Catherine Est, Montréal, QC, Canada
-URL:https://18.boucle.events/en/events/montreal/soiree-shibari
-DESCRIPTION:Source: Tension. Price: C$35. 18+ rope jam with shibari perform
- ances followed by open rope practice; no wheelchair access listed. Event U
- RL: https://18.boucle.events/en/events/montreal/soiree-shibari
-END:VEVENT
-BEGIN:VEVENT
-
-UID:tensionopenspace-2026-12-10@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261210T180000
-DTEND;TZID=America/Toronto:20261210T220000
-SUMMARY:Tension: Open Space
+UID:8b59f996411d92aed560c1543b52@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261227T123000
+DTEND;TZID=TZID:America/Toronto:20261227T173000
+SUMMARY:Tension: Fundamentals - INTRO for Couples - FRENCH
 LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/lieux/montreal/tension
-DESCRIPTION:Source: Tension. Price: C$12. 18+ rope jam; no wheelchair acces
- s listed. Event URL: https://18.boucle.events/en/lieux/montreal/tension
+URL:https://18.boucle.events/en/events/montreal/fondamentaux-intro-pour-cou
+ ples-francais
+DESCRIPTION:C$80\; 18+\; introductory rope class for couples. Event URL: ht
+ tps://18.boucle.events/en/events/montreal/fondamentaux-intro-pour-couples-
+ francais
 END:VEVENT
 BEGIN:VEVENT
-
-UID:tensionhowtotreatrope-2026-12-12@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261212T130000
-DTEND;TZID=America/Toronto:20261212T170000
-SUMMARY:Tension: How to treat Rope
+UID:fecfb9ce6881f3c1a25050a3529a@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261228T180000
+DTEND;TZID=TZID:America/Toronto:20261228T210000
+SUMMARY:Tension: Hypno - 156 – EN - Hypnotic Submission / Hypno Submissio
+ n
 LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/lieux/montreal/tension
-DESCRIPTION:Source: Tension. Price: Free. 18+ kink workshop. Event URL: htt
- ps://18.boucle.events/en/lieux/montreal/tension
+URL:https://18.boucle.events/fr/events/montreal/hypno-156-en-soumission-hyp
+ notique-hypno-submission
+DESCRIPTION:C$20–40\; 18+\; English hypnosis class/practice. Event URL: h
+ ttps://18.boucle.events/fr/events/montreal/hypno-156-en-soumission-hypnoti
+ que-hypno-submission
 END:VEVENT
 BEGIN:VEVENT
-
-UID:tensionboundtoconnectcreatingattachments-2026-12-16@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261216T180000
-DTEND;TZID=America/Toronto:20261216T213000
-SUMMARY:Tension: Bound to Connect | Creating Attachments
+UID:34b8693ec93246297b919e4753ba@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261230T180000
+DTEND;TZID=TZID:America/Toronto:20261230T210000
+SUMMARY:Tension: Floorplay - Getting over and under your skin
 LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/lieux/montreal/tension
-DESCRIPTION:Source: Tension. Price: C$12. 18+ rope jam. Event URL: https://
- 18.boucle.events/en/lieux/montreal/tension
+URL:https://18.boucle.events/fr/events/montreal/floorplay-jeux-au-sol-getti
+ ng-over-and-under-your-skin
+DESCRIPTION:C$60 per duo\; 18+\; Fundamentals prerequisite. Event URL: http
+ s://18.boucle.events/fr/events/montreal/floorplay-jeux-au-sol-getting-over
+ -and-under-your-skin
 END:VEVENT
 BEGIN:VEVENT
-
-UID:tensionmensropenightmensropenightdecember-2026-12-18@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261218T180000
-DTEND;TZID=America/Toronto:20261218T220000
-SUMMARY:Tension / Men's Rope Night: Men's Rope Night | December
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/lieux/montreal/tension
-DESCRIPTION:Source: Tension / Men's Rope Night. Price: C$20 + tax. 18+ rope
-  jam. Event URL: https://18.boucle.events/en/lieux/montreal/tension
+UID:8a655840109becb4ba5dbd3c1cff@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261230T180000
+DTEND;TZID=TZID:America/Toronto:20261230T210000
+SUMMARY:Tension: Hypno - 235 - EN - Mantras
+LOCATION:The Cats Lounge\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/events/montreal/hypno-235-en-mantras
+DESCRIPTION:C$40\; 18+\; English hypnosis workshop. Event URL: https://18.b
+ oucle.events/en/events/montreal/hypno-235-en-mantras
 END:VEVENT
 BEGIN:VEVENT
-
-UID:tensionfrixionhypnoenhypnosisfundamentals-2027-01-04@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270104T180000
-DTEND;TZID=America/Toronto:20270104T210000
-SUMMARY:Tension / Frixion: Hypno - EN - Hypnosis Fundamentals
-LOCATION:Frixion\, Montréal\, QC\, Canada (street address not listed)
-URL:https://18.boucle.events/en/montreal/ateliers
-DESCRIPTION:Source: Tension / Frixion. Price: C$40. 18+ English-language hy
- pnosis fundamentals workshop. Event URL: https://18.boucle.events/en/montr
- eal/ateliers
+UID:13376d5a89d7ee06a378b1512476@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261231T210000
+DTEND;TZID=TZID:America/Toronto:20270101T030000
+SUMMARY:Cirque De Boudoir: CARNAVALESQUE NEW YEAR'S EVE 2026
+LOCATION:Théâtre Paradoxe\, 5959 Boulevard Monk\, Montréal\, QC\, Canada
+URL:https://www.cirquedeboudoir.com/en/events/2026-12_carnavalesque-new-yea
+ rs-eve
+DESCRIPTION:18+ New Year's Eve fetish/circus party\; Strip Carnival theme\;
+  ticket price varies by tier. Event URL: https://www.cirquedeboudoir.com/e
+ n/events/2026-12_carnavalesque-new-years-eve
 END:VEVENT
 BEGIN:VEVENT
-
-UID:opalaceexplorechillplaymadsropes-2027-01-08@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270108T190000
-DTEND;TZID=America/Toronto:20270108T230000
-SUMMARY:Opalace: Explore\, chill & play : Mad's Ropes
-LOCATION:Opalace\, Montréal\, QC\, Canada (address after registration)
-URL:https://www.opalace.org/event-details/explore-chill-play-devils-ropes-2
- 026-12-10-19-00
-DESCRIPTION:Source: Opalace. Price: C$20 + taxes/fees. Rope workshop\, soci
- al and play\; recommended dress: BDSM\, fetish\, goth\, lingerie\, leather
- \, latex\, PVC or black. Event URL: https://www.opalace.org/event-details/
- explore-chill-play-devils-ropes-2026-12-10-19-00
+UID:f24267c56774a46012691f4510f4@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20261231T180000
+DTEND;TZID=TZID:America/Toronto:20270101T030000
+SUMMARY:Club Luxuria: EXTRAVAGANZA New Years Eve 2027
+LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
+ N 1M4\, Canada
+URL:https://en.clubluxuria.ca/event-details/extravaganza-new-years-eve-2027
+DESCRIPTION:Couples C$75\; women C$25\; dinner options and VIP packages als
+ o listed. Glamorous NYE event\; membership card not included. Event URL: h
+ ttps://en.clubluxuria.ca/event-details/extravaganza-new-years-eve-2027
 END:VEVENT
 BEGIN:VEVENT
-
-UID:tensionshibarire-2027-01-29@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270129T203000
-DTEND;TZID=America/Toronto:20270129T223000
-SUMMARY:Tension: SHIBARIRE
-LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
-URL:https://18.boucle.events/en/lieux/montreal/tension
-DESCRIPTION:Source: Tension. Price: C$25. 18+ rope jam. Event URL: https://
- 18.boucle.events/en/lieux/montreal/tension
+UID:188832bd0ecc8334333f4203a44c@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270101T210000
+DTEND;TZID=TZID:America/Toronto:20270102T030000
+SUMMARY:Club Luxuria: REPEAT – NEW YEAR’S EVE 2027
+LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
+ N 1M4\, Canada
+URL:https://en.clubluxuria.ca/event-details/repeat-new-years-eve-2027
+DESCRIPTION:Ticket prices not confirmed in accessible detail. Second New Ye
+ ar's celebration\; membership conditions may apply. Event URL: https://en.
+ clubluxuria.ca/event-details/repeat-new-years-eve-2027
 END:VEVENT
 BEGIN:VEVENT
-
-UID:opalaceleroyaumedopalesoireemedievale-2027-01-30@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270130T200000
-DTEND;TZID=America/Toronto:20270131T020000
-SUMMARY:Opalace: Le Royaume d'Opale - Soirée médiévale
-LOCATION:Venue to be confirmed\, Montréal\, QC\, Canada
-URL:https://www.opalace.org/event-details/le-royaume-dopale-soiree-medieval
- e-2027-01-30-20-00
-DESCRIPTION:Source: Opalace. Price: C$25 + taxes/fees. 18+ play party\; med
- ieval/fantasy dress encouraged. Event URL: https://www.opalace.org/event-d
- etails/le-royaume-dopale-soiree-medievale-2027-01-30-20-00
-END:VEVENT
-BEGIN:VEVENT
-
-UID:cabaretdecuriositeseveofsinwanderingsouls-2026-12-29@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261229T190000
-DTEND;TZID=America/Toronto:20261230T030000
-SUMMARY:Cabaret de Curiosités: Eve of Sin: Wandering Souls
-LOCATION:Cabaret de Curiosités\, 4264 Rue Sainte-Catherine E\, Montréal\,
-  QC H1V 3R6\, Canada
-URL:https://www.cabaretdecuriosites.com/event-details/eve-of-sin-wandering-
- souls
-DESCRIPTION:Source: Cabaret de Curiosités. Price: Not listed. Fetish eveni
- ng\, impact-play party and burlesque. Dress code: wear a fantasy\, fairy\,
-  holiday or sexy outfit. Event URL: https://www.cabaretdecuriosites.com/ev
- ent-details/eve-of-sin-wandering-souls
-END:VEVENT
-BEGIN:VEVENT
-
-UID:lorageclubpubliquedisgraceno86-2027-01-01@mtl-events
-DTSTAMP:20261206T201418Z
+UID:50e849cbfc1a52ffe5a4a2d325da@mtl-events
+DTSTAMP:20261220T202300Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:L'Orage Club: Publique Disgrace no.86
 LOCATION:L'Orage Club\, 7700 12th Avenue\, Montréal\, QC H2A 2Y7\, Canada
 URL:https://www.orage.club/en/post/friday-january-1-2027
-DESCRIPTION:Source: L'Orage Club. Price: Couples C$90\; single woman C$35\;
-  single man C$125\; membership extra. Time not listed. Private members-onl
- y club\; membership required. Players: leather\, latex\, vinyl or usual pl
- ay outfits. Guests: dark evening/sexy attire or lingerie for women\; men i
- n black city clothes\, no jeans/sports shoes/T-shirts/tank tops. Explicit 
- sexual activity may be visible\; consent and respect required. No photos o
- r phones. Event URL: https://www.orage.club/en/post/friday-january-1-2027
+DESCRIPTION:Couples C$90\; single woman C$35\; single man C$125\; membershi
+ p extra. Private members-only club\; explicit sexual activity may be visib
+ le\; consent required\; no photos or phones. Time not confirmed. Event URL
+ : https://www.orage.club/en/post/friday-january-1-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:blufmontrealblufmontrealchristmasdinnerandmonthlymeetup-2026-12-11@mtl-
- events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261211T180000
-DTEND;TZID=America/Toronto:20261211T220000
-SUMMARY:BLUF Montréal: BLUF Montréal: Christmas Dinner and Monthly Meetup
-LOCATION:Restaurant Notre-Boeuf-de-Grâce\, 1302 Rue Sainte-Catherine Est\,
-  Montréal\, QC\, Canada
-URL:https://boucle.events/en/events/montreal/bluf-montreal-souper-de-noel-e
- t-rencontre-mensuelle-2026-12-11
-DESCRIPTION:Source: BLUF Montréal. Price: Not listed. Leather-community so
- cial dinner 18:00–20:00\, followed by monthly meetup at Bar Le Stud 20:0
- 0–22:00. Audience: gay men. BLUF dress code mandatory\; no play on site.
-  Event URL: https://boucle.events/en/events/montreal/bluf-montreal-souper-
- de-noel-et-rencontre-mensuelle-2026-12-11
+UID:07197fdb0f17dda55772db8ae404@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270106T180000
+DTEND;TZID=TZID:America/Toronto:20270106T210000
+SUMMARY:Tension: Floorplay - Gote’s and Structures
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/events/montreal/floorplay-jeux-au-sol-gotes
+ -and-structures
+DESCRIPTION:C$60\; 18+\; no wheelchair access listed. Event URL: https://18
+ .boucle.events/en/events/montreal/floorplay-jeux-au-sol-gotes-and-structur
+ es
 END:VEVENT
 BEGIN:VEVENT
-UID:blufmontrealblufmontrealmonthlygathering-2027-01-08@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270108T200000
-DTEND;TZID=America/Toronto:20270108T220000
-SUMMARY:BLUF Montréal: BLUF Montréal: Monthly Gathering
-LOCATION:Bar Le Stud\, 1812 Rue Sainte-Catherine Est\, Montréal\, QC\, Can
- ada
-URL:https://qcal.app/event/bluf-montreal-rencontre-mensuelle-monthly-gather
- ing-montreal-quebec-ca?date=2026-12-11
-DESCRIPTION:Source: BLUF Montréal. Price: Not listed. Monthly leather-comm
- unity gathering for gay men. BLUF dress code mandatory\; no play on site. 
- Event URL: https://qcal.app/event/bluf-montreal-rencontre-mensuelle-monthl
- y-gathering-montreal-quebec-ca?date=2026-12-11
+UID:d763238685fe8b04c51e2bb745e3@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270108T190000
+DTEND;TZID=TZID:America/Toronto:20270108T230000
+SUMMARY:Opalace: Explore\, chill & play : Mad's Ropes
+LOCATION:Opalace\, Montréal\, QC\, Canada (address after registration)
+URL:https://www.opalace.org/event-details/explore-chill-play-mads-ropes-202
+ 7-01-08-19-00
+DESCRIPTION:C$20 + taxes/fees\; 18+ rope workshop\, social and play. Event 
+ URL: https://www.opalace.org/event-details/explore-chill-play-mads-ropes-2
+ 027-01-08-19-00
 END:VEVENT
 BEGIN:VEVENT
-UID:lorageclubwhiteballfrostededition-2026-12-19@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:L'Orage Club: WHITE BALL – FROSTED EDITION
-LOCATION:L’Orage Club\, 7700 12e Avenue\, Montréal\, QC H2A 2Y7\, Canada
-URL:https://www.orage.club/en/post/saturday-dec-19th-2026
-DESCRIPTION:Source: L’Orage Club. Time not confirmed. Price: not listed. 
- Membership required. Saturday evenings reserved for couples and single wom
- en. Dress code: white outfits\, shimmering fabrics\, sequins\, sparkling j
- ewellery and frosted accessories. Event URL: https://www.orage.club/en/pos
- t/saturday-dec-19th-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-10@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261210T190000
-SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
-LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
- , Canada
-URL:https://poudingchomeur.com/en/event/tits-the-season-3-the-unholy-trinit
- y-2026-12-10
-DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
- organizer posted C$25 flash price before Nov 28\; current listed price aft
- er sale C$35). Time listed as 19:00\; end time not listed. Burlesque holid
- ay pageant fundraiser. Event URL: https://poudingchomeur.com/en/event/tits
- -the-season-3-the-unholy-trinity-2026-12-10
-END:VEVENT
-BEGIN:VEVENT
-UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-11@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20261211T200000
-DTEND;TZID=America/Toronto:20261211T230000
-SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
-LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
- , Canada
-URL:https://cultmtl.com/event/tits-the-season-3-the-unholy-trinity/
-DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
- organizer posted C$25 flash price before Nov 28\; current listed price aft
- er sale C$35). Time listed as 20:00–23:00. Burlesque holiday pageant fun
- draiser. Event URL: https://cultmtl.com/event/tits-the-season-3-the-unholy
- -trinity/
-END:VEVENT
-BEGIN:VEVENT
-UID:glamgamproductionstitstheseason3theunholytrinity-2026-12-12@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Café Cléopâtre: Tits the Season 3: The Unholy Trinity
-LOCATION:Café Cléopâtre\, 1230 Boulevard Saint-Laurent\, Montréal\, QC\
- , Canada
-URL:https://www.gayout.com/usa-canada/canada/montreal/events/glam-gam-produ
- ctions-presents-tits-the-season-3-the-unholy-trinity-2026-12-12
-DESCRIPTION:Source: Glam Gam Productions / Café Cléopâtre. Price: C$35 (
- organizer posted C$25 flash price before Nov 28\; current listed price aft
- er sale C$35). Time not listed\; date confirmed by organizer's public cast
-  announcements and public event listings. Burlesque holiday pageant fundra
- iser. Event URL: https://www.gayout.com/usa-canada/canada/montreal/events/
- glam-gam-productions-presents-tits-the-season-3-the-unholy-trinity-2026-12
- -12
-END:VEVENT
-BEGIN:VEVENT
-UID:tensionintrostrangulationakachoking-2027-01-09@mtl-events
-DTSTAMP:20261206T201418Z
-DTSTART;TZID=America/Toronto:20270109T150000
-DTEND;TZID=America/Toronto:20270109T173000
+UID:82a9744566e225ffc64e8cbb46de@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270109T150000
+DTEND;TZID=TZID:America/Toronto:20270109T173000
 SUMMARY:Tension: Intro to Strangulation AKA Choking
 LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
 URL:https://18.boucle.events/en/events/montreal/intro-to-strangulation-aka-
  choking
-DESCRIPTION:Source: Tension / House of O. Price: C$30 observer / C$60 paire
- d ticket. 18+\; no wheelchair access. Workshop in English\; doors 15:00\, 
- workshop begins 15:30. Event URL: https://18.boucle.events/en/events/montr
- eal/intro-to-strangulation-aka-choking
+DESCRIPTION:C$30 observer / C$60 paired ticket\; 18+\; English risk-mitigat
+ ion workshop. Event URL: https://18.boucle.events/en/events/montreal/intro
+ -to-strangulation-aka-choking
+END:VEVENT
+BEGIN:VEVENT
+UID:386747ba1e2974188590e4d1d5ff@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270113T180000
+DTEND;TZID=TZID:America/Toronto:20270113T210000
+SUMMARY:Tension: Floorplay - Flow & Moving your partner in rope
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/events/montreal/floorplay-jeux-au-sol-flow-
+ moving-your-partner-in-rope
+DESCRIPTION:C$60\; 18+\; no wheelchair access listed. Event URL: https://18
+ .boucle.events/en/events/montreal/floorplay-jeux-au-sol-flow-moving-your-p
+ artner-in-rope
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb1ee24688ef09d4fbe64d404d8@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270116T180000
+DTEND;TZID=TZID:America/Toronto:20270117T030000
+SUMMARY:Club Luxuria: BAL MASQUÉ ÉROTIQUE 5è ÉDITION
+LOCATION:Complexe Le Luxuria\, 8820 Boul. Saint-Laurent\, Montréal\, QC H2
+ N 1M4\, Canada
+URL:https://en.clubluxuria.ca/event-details/bal-masque-erotique-5e-edition
+DESCRIPTION:Ticket price not confirmed in accessible details\; erotic maske
+ d-ball event. Event URL: https://en.clubluxuria.ca/event-details/bal-masqu
+ e-erotique-5e-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:f82f8646777745b8892cc5f033e4@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:L'Orage Club: COSMIC ATTRACTION / CLAC party
+LOCATION:L'Orage Club\, 7700 12th Avenue\, Montréal\, QC H2A 2Y7\, Canada
+URL:https://www.orage.club/en/post/saturday-jan-16th-2027
+DESCRIPTION:C$100 per couple including one-night membership\; Saturdays res
+ erved for couples and single women. Private club. Time not confirmed. Even
+ t URL: https://www.orage.club/en/post/saturday-jan-16th-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:36f65098a891604d985e710f4a77@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270120T180000
+DTEND;TZID=TZID:America/Toronto:20270120T210000
+SUMMARY:Tension: Floorplay - Hojos everywhere
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://boucle.events/en/events/montreal/floorplay-jeux-au-sol-hojos-ev
+ erywhere
+DESCRIPTION:C$60\; no wheelchair access listed. Event URL: https://boucle.e
+ vents/en/events/montreal/floorplay-jeux-au-sol-hojos-everywhere
+END:VEVENT
+BEGIN:VEVENT
+UID:0d490dc87b585313ee5cb991a167@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270121T190000
+DTEND;TZID=TZID:America/Toronto:20270121T230000
+SUMMARY:Opalace: Explore\, chill & play - Devil's Touch : Fire Play
+LOCATION:Opalace\, Montréal\, QC\, Canada (address after registration)
+URL:https://www.opalace.org/event-details/explore-chill-play-devils-touch-f
+ ire-play-2027-01-21-19-00
+DESCRIPTION:C$20 + taxes/fees\; 18+ social/play and fire-play workshop\; wo
+ rkshop starts 19:30. Event URL: https://www.opalace.org/event-details/expl
+ ore-chill-play-devils-touch-fire-play-2027-01-21-19-00
+END:VEVENT
+BEGIN:VEVENT
+UID:4811bc3d777c2dc2cdfc4d2849c5@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270122T190000
+DTEND;TZID=TZID:America/Toronto:20270122T220000
+SUMMARY:Cafe Cleopatra: The Slut Show
+LOCATION:Café Cléopatra\, 1230 Boulevard Saint-Laurent\, Montréal\, QC H
+ 2X 2S5\, Canada
+URL:https://www.eventbrite.ca/e/the-slut-show-tickets-2003221129323
+DESCRIPTION:Sold out when checked\; pole\, burlesque and glamour show\; 3 h
+ ours. Event URL: https://www.eventbrite.ca/e/the-slut-show-tickets-2003221
+ 129323
+END:VEVENT
+BEGIN:VEVENT
+UID:266c51286006db4964e598fe45a5@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270127T180000
+DTEND;TZID=TZID:America/Toronto:20270127T210000
+SUMMARY:Tension: Floorplay - Mermaids & booty baskets
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/lieux/montreal/tension
+DESCRIPTION:C$60\; no wheelchair access listed. Event URL: https://18.boucl
+ e.events/en/lieux/montreal/tension
+END:VEVENT
+BEGIN:VEVENT
+UID:89a16d7af2f6aa61e57be6867d47@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270128T190000
+DTEND;TZID=TZID:America/Toronto:20270128T230000
+SUMMARY:Opalace: Explore\, chill & play - Deep Impact Play
+LOCATION:Opalace\, Montréal\, QC\, Canada (address after registration)
+URL:https://18.boucle.events/fr/events/montreal/explore-chill-play-deep-imp
+ act-play-2027-01-28
+DESCRIPTION:C$20 + taxes/fees\; 18+ social\, play and workshop. Event URL: 
+ https://18.boucle.events/fr/events/montreal/explore-chill-play-deep-impact
+ -play-2027-01-28
+END:VEVENT
+BEGIN:VEVENT
+UID:fc8cc7e4da4ed836985c7a320c38@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270129T203000
+DTEND;TZID=TZID:America/Toronto:20270129T223000
+SUMMARY:Tension: SHIBARIRE
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/events/montreal/shibarire
+DESCRIPTION:C$25\; 18+ rope jam. Event URL: https://18.boucle.events/en/eve
+ nts/montreal/shibarire
+END:VEVENT
+BEGIN:VEVENT
+UID:87c6f9c4054f3ad6ded153dfe287@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270130T200000
+DTEND;TZID=TZID:America/Toronto:20270131T020000
+SUMMARY:Opalace: Le Royaume d'Opale - Soirée médiévale
+LOCATION:Venue to be confirmed\, Montréal\, QC\, Canada
+URL:https://www.opalace.org/event-details/le-royaume-dopale-soiree-medieval
+ e-2027-01-30-20-00
+DESCRIPTION:C$25 + taxes/fees\; 18+ play party\; medieval/fantasy dress enc
+ ouraged. Event URL: https://www.opalace.org/event-details/le-royaume-dopal
+ e-soiree-medievale-2027-01-30-20-00
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0677d859f388ac0c31d8463f34@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270201T180000
+DTEND;TZID=TZID:America/Toronto:20270201T210000
+SUMMARY:Tension: Hypno - FR - Hypnosis Fundamentals
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/organisations/montreal/tension
+DESCRIPTION:C$40\; 18+ French-language hypnosis fundamentals. Event URL: ht
+ tps://18.boucle.events/en/organisations/montreal/tension
+END:VEVENT
+BEGIN:VEVENT
+UID:1fafad9f69b390afcc6499c1336f@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270203T180000
+DTEND;TZID=TZID:America/Toronto:20270203T210000
+SUMMARY:Tension: Floorplay - Half hitch’n | Even when backwards always fo
+ rwards
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/lieux/montreal/tension
+DESCRIPTION:C$60\; kink workshop. Event URL: https://18.boucle.events/en/li
+ eux/montreal/tension
+END:VEVENT
+BEGIN:VEVENT
+UID:2fef8f2eb301016dc5b09b2fe99f@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Salon Tentation: Salon Tentation Montréal
+LOCATION:Grand Quai du Port de Montréal\, 200 rue de la Commune Ouest\, Mo
+ ntréal\, QC\, Canada
+URL:https://boucle.events/en/events/montreal/salon-tentation-montreal-2027-
+ 02-05
+DESCRIPTION:18+ sex-positive festival with exhibitors\, talks\, workshops a
+ nd shows\; Friday 16:00–24:00 (free 16:00–17:00)\, Saturday 12:00–24
+ :00\, Sunday 11:00–18:00 (free 16:00–18:00)\; price otherwise not list
+ ed. Event URL: https://boucle.events/en/events/montreal/salon-tentation-mo
+ ntreal-2027-02-05
+END:VEVENT
+BEGIN:VEVENT
+UID:c81b343f9fd204d39c44cb0f7ca3@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270206T133000
+DTEND;TZID=TZID:America/Toronto:20270206T160000
+SUMMARY:Tension: Intro to Kinky Grappling
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/organisations/montreal/tension
+DESCRIPTION:C$60\; 18+ kink workshop. Event URL: https://18.boucle.events/e
+ n/organisations/montreal/tension
+END:VEVENT
+BEGIN:VEVENT
+UID:dbdfbe40edb4824f287ddfb4a6c0@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270211T203000
+DTEND;TZID=TZID:America/Toronto:20270211T224500
+SUMMARY:Cafe Cleopatra: A taste of Sweetness
+LOCATION:Café Cléopatra\, 1230 Boulevard Saint-Laurent\, Montréal\, QC H
+ 2X 2S5\, Canada
+URL:https://www.eventbrite.ca/e/a-taste-of-sweetness-tickets-2003888278785
+DESCRIPTION:18+ sensual pole show\; paid admission\, price not shown in acc
+ essible listing\; doors 19:30. Event URL: https://www.eventbrite.ca/e/a-ta
+ ste-of-sweetness-tickets-2003888278785
+END:VEVENT
+BEGIN:VEVENT
+UID:63c0a4ba7d4a56573ccebcdb1b9c@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270213T210000
+DTEND;TZID=TZID:America/Toronto:20270214T030000
+SUMMARY:Adult Cabaret Eventbrite: LA BELLA CHANEL EN MONTREAL - Noche del D
+ esquite - Especial SanValentin2027
+LOCATION:Salle Dévotion\, 3207 Rue Jarry Est\, Montréal\, QC H1Z 2E3\, Ca
+ nada
+URL:https://www.eventbrite.ca/e/la-bella-chanel-en-montreal-noche-del-desqu
+ ite-especial-sanvalentin2027-tickets-2005619756682
+DESCRIPTION:C$75\; sensual Valentine's event with meet-and-greet\, photos\,
+  gifts and entertainment\; limited seating. Event URL: https://www.eventbr
+ ite.ca/e/la-bella-chanel-en-montreal-noche-del-desquite-especial-sanvalent
+ in2027-tickets-2005619756682
+END:VEVENT
+BEGIN:VEVENT
+UID:a3e2e25dc5c080f5740daf322534@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=TZID:America/Toronto:20270217T180000
+DTEND;TZID=TZID:America/Toronto:20270217T210000
+SUMMARY:Tension: Floorplay - Gladiator suits | Structure & Chaos
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://boucle.events/en?suite=1
+DESCRIPTION:C$60\; kink workshop. Event URL: https://boucle.events/en?suite
+ =1
 END:VEVENT
 END:VCALENDAR
