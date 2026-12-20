@@ -454,4 +454,27 @@ DESCRIPTION:C$40\; 18+ English-language hypnosis fundamentals workshop. Eve
  nt URL: https://18.boucle.events/en/events/montreal/hypno-en-hypnosis-fund
  amentals-fondamentaux-de-lhypnose
 END:VEVENT
+BEGIN:VEVENT
+UID:20261225-tension-misfit-knotty-x-mas-potluck-chill-@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=America/Toronto:20261225T180000
+DTEND;TZID=America/Toronto:20261226T010000
+SUMMARY:Tension: Misfit Knotty X-Mas (Potluck & Chill)
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/lieux/montreal/tension
+DESCRIPTION:Free community munch\, potluck and chill. Event URL: https://18
+ .boucle.events/en/lieux/montreal/tension
+END:VEVENT
+BEGIN:VEVENT
+UID:tension-soiree-shibari-2026-12-26@mtl-events
+DTSTAMP:20261220T202300Z
+DTSTART;TZID=America/Toronto:20261226T200000
+DTEND;TZID=America/Toronto:20261226T223000
+SUMMARY:Tension: Soirée Shibari
+LOCATION:Tension\, 1121 Sainte-Catherine Est\, Montréal\, QC\, Canada
+URL:https://18.boucle.events/en/events/montreal/soiree-shibari
+DESCRIPTION:C$35. 18+ rope jam with shibari performances followed by open r
+ ope practice; no wheelchair access listed. Event URL: https://18.boucle.ev
+ ents/en/events/montreal/soiree-shibari
+END:VEVENT
 END:VCALENDAR
