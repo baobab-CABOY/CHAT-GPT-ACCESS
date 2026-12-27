@@ -400,7 +400,6 @@ URL:https://18.boucle.events/en/events/montreal/hypno-en-hypnosis-fundament
 DESCRIPTION:C$40\; 18+ English-language hypnosis fundamentals workshop. Eve
  nt URL: https://18.boucle.events/en/events/montreal/hypno-en-hypnosis-fund
  amentals-fondamentaux-de-lhypnose
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-slow-burn@mtl-events
@@ -415,8 +414,6 @@ DESCRIPTION:C$32 + C$4.79 taxes/fees. Burlesque show. Event URL: https://ww
  w.wiggleroom.ca/event-details/the-slow-burn
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-night-of-tease@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270108T190000
@@ -427,8 +424,6 @@ LOCATION:The Wiggle Room\, 3874 Boulevard Saint-Laurent\, Montréal\, QC H2
 URL:https://www.wiggleroom.ca/event-details/a-night-of-tease-1
 DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Burlesque show. Eve
  nt URL: https://www.wiggleroom.ca/event-details/a-night-of-tease-1
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-champagne-glitter@mtl-events
@@ -444,8 +439,6 @@ DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Glamour and burlesq
  /event-details/champagne-and-glitter
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-netflix-tease@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270115T190000
@@ -456,8 +449,6 @@ LOCATION:The Wiggle Room\, 3874 Boulevard Saint-Laurent\, Montréal\, QC H2
 URL:https://www.wiggleroom.ca/event-details/netflix-tease
 DESCRIPTION:Price not visible. Themed burlesque show. Event URL: https://ww
  w.wiggleroom.ca/event-details/netflix-tease
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-golden-age@mtl-events
@@ -473,8 +464,6 @@ DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Classic glamour bur
  of-burlesque
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-follies@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270122T190000
@@ -486,8 +475,6 @@ URL:https://www.wiggleroom.ca/event-details/burlesque-follies
 DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Burlesque\, comedy 
  and theatrical variety. Event URL: https://www.wiggleroom.ca/event-details
  /burlesque-follies
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-sweet-temptation@mtl-events
@@ -502,8 +489,6 @@ DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Burlesque show. Eve
  nt URL: https://www.wiggleroom.ca/event-details/sweet-temptation
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-cosplay-foreplay@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270124T190000
@@ -515,8 +500,6 @@ URL:https://www.wiggleroom.ca/event-details/cosplay-foreplay
 DESCRIPTION:C$32 + C$4.79 taxes/fees. Cosplay-themed burlesque with trivia 
  and audience interaction. Event URL: https://www.wiggleroom.ca/event-detai
  ls/cosplay-foreplay
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-jennifer-coolidges@mtl-events
@@ -533,8 +516,6 @@ DESCRIPTION:C$27 + C$4.04 taxes/fees. Camp burlesque\, drag and comedy. Eve
  er-coolidges
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-spectacular@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270129T190000
@@ -545,8 +526,6 @@ LOCATION:The Wiggle Room\, 3874 Boulevard Saint-Laurent\, Montréal\, QC H2
 URL:https://www.wiggleroom.ca/event-details/burlesque-spectacular-1
 DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Live burlesque. Eve
  nt URL: https://www.wiggleroom.ca/event-details/burlesque-spectacular-1
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-capes-corsets@mtl-events
@@ -562,8 +541,6 @@ DESCRIPTION:C$40 + C$5.99 taxes/fees for backroom seat. Heroes-and-villains
  s-corsets-chaos
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wiggle-queen-burlesque@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;TZID=America/Toronto:20270204T183000
@@ -576,8 +553,6 @@ URL:https://www.wiggleroom.ca/event-details/we-will-wiggle-you-queen-burles
 DESCRIPTION:C$27 + C$4.04 taxes/fees. Queen-themed burlesque show. Event UR
  L: https://www.wiggleroom.ca/event-details/we-will-wiggle-you-queen-burles
  que
-END:VEVENT
-BEGIN:VEVENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lustcove-lunar@mtl-events
@@ -595,8 +570,6 @@ DESCRIPTION:18+. QTBIPOC performers' Lunar New Year show. Ticket price not
  al-lunar-new-year-show-tickets-2006892110326
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tension-open-jan14@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;VALUE=DATE:20270114
@@ -609,8 +582,6 @@ DESCRIPTION:Time not confirmed. Supervised open rope practice\; all levels
  tps://tensionmtl.ca/pages/open-space
 END:VEVENT
 BEGIN:VEVENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tension-open-jan28@mtl-events
 DTSTAMP:20261227T203614Z
 DTSTART;VALUE=DATE:20270128
@@ -621,6 +592,5 @@ URL:https://tensionmtl.ca/pages/open-space
 DESCRIPTION:Time not confirmed. Supervised open rope practice\; all levels 
  and styles welcome. Dress comfortable\; no exposed genitals. Event URL: ht
  tps://tensionmtl.ca/pages/open-space
-END:VEVENT
 END:VEVENT
 END:VCALENDAR
